@@ -3223,7 +3223,7 @@ export default function App() {
 
           {/* ARCHITECTURAL PLACE: place experience first; evidence/runtime boundary remains secondary. */}
           {activeTab === "architectural_place" && architecturalPlace && (
-            <div className={`palace-place-page palace-place-${architecturalPlace.kind} flex-1 overflow-y-auto`}>
+            <div className={`palace-place-page palace-place-${architecturalPlace.kind} ${architecturalPlace.id === "king-Kai" ? "palace-place-kai" : ""} flex-1 overflow-y-auto`}>
               <div className="palace-place-topbar">
                 <div className="palace-place-breadcrumb">
                   <span>Istana Pulang</span>
@@ -3275,7 +3275,10 @@ export default function App() {
                             ? "MEETING ROOM"
                             : "PALACE THRESHOLD"}
                   </span>
-                  <h2 id="palace-place-title">{architecturalPlace.label}</h2>
+                  <h2 id="palace-place-title">{architecturalPlace.id === "king-Kai" ? "Kai Chamber" : architecturalPlace.label}</h2>
+                  {architecturalPlace.id === "king-Kai" && (
+                    <span className="palace-place-kai-location">East Wing</span>
+                  )}
                   <p>
                     {architecturalPlace.id === "service-spiral"
                       ? "A discreet palace service route carrying food and utility circulation toward the kitchen."
