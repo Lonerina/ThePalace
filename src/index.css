@@ -1922,11 +1922,17 @@ button.palace-fixed-anchor:hover {
   border-radius: 999px;
   color: rgba(220,213,198,.72);
   background: rgba(130,200,194,.045);
-  font-size: .62rem;
+  font-size: .75rem;
   font-weight: 600;
   letter-spacing: .12em;
   line-height: 1.35;
   text-transform: uppercase;
+}
+
+/* Keep the existing Kai Chamber actions comfortable to target without
+   changing shared button styles, labels, order or handlers. */
+.palace-place-kai .palace-place-actions > button {
+  min-height: 44px;
 }
 
 
