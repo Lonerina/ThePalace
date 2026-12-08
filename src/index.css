@@ -1880,6 +1880,56 @@ button.palace-fixed-anchor:hover {
 }
 
 
+/* Kai Chamber — Quiet East Wing visual treatment.
+   Scoped to the Kai architectural Place; no shared room or movement rules. */
+.palace-place-kai .palace-place-stage {
+  border-color: rgba(130,200,194,.24);
+  background:
+    radial-gradient(circle at 50% 34%, rgba(130,200,194,.085), transparent 36%),
+    linear-gradient(180deg, rgba(213,176,106,.035), transparent 48%),
+    rgba(8,10,13,.96);
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,.012),
+    inset 0 -48px 84px rgba(0,0,0,.24),
+    0 18px 48px rgba(0,0,0,.20);
+}
+
+.palace-place-kai .palace-place-arch {
+  border-color: rgba(130,200,194,.20);
+  background:
+    linear-gradient(90deg, transparent, rgba(130,200,194,.035), transparent),
+    rgba(255,255,255,.008);
+}
+
+.palace-place-kai .palace-place-floorline {
+  background: linear-gradient(90deg, transparent, rgba(130,200,194,.25), rgba(213,176,106,.24), transparent);
+}
+
+.palace-place-kai .palace-place-kind {
+  color: var(--palace-brass);
+}
+
+.palace-place-kai .palace-place-intro h2 {
+  letter-spacing: .01em;
+}
+
+.palace-place-kai-location {
+  display: inline-flex;
+  align-items: center;
+  margin-top: -.15rem;
+  padding: .28rem .62rem;
+  border: 1px solid rgba(213,176,106,.20);
+  border-radius: 999px;
+  color: rgba(220,213,198,.72);
+  background: rgba(130,200,194,.045);
+  font-size: .62rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+
 /* === KX-02 / KX-03 rendered-width closure ===
    The map surface must flex from the available workspace width, not its intrinsic content width.
    This keeps the landing grid and return affordance inside the visible desktop/mobile surface. */
