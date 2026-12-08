@@ -1778,6 +1778,36 @@ button.palace-fixed-anchor:hover {
   height: 62%;
 }
 
+/* Kai Chamber — visual-only distinction within the established palace language.
+   The treatment adds no spatial, route, runtime, or historical claims. */
+.palace-place-stage[data-place-id="king-Kai"] {
+  border-color: rgba(130, 200, 194, .28);
+  background:
+    radial-gradient(ellipse at 50% 27%, rgba(130, 200, 194, .105), transparent 38%),
+    linear-gradient(145deg, rgba(213, 176, 106, .045), transparent 52%),
+    rgba(8, 10, 13, .96);
+  box-shadow:
+    inset 0 -70px 110px rgba(0, 0, 0, .32),
+    inset 0 0 0 1px rgba(213, 176, 106, .055),
+    0 20px 60px rgba(0, 0, 0, .22);
+}
+
+.palace-place-stage[data-place-id="king-Kai"] .palace-place-arch {
+  border-color: rgba(130, 200, 194, .25);
+  background:
+    linear-gradient(90deg, transparent, rgba(130, 200, 194, .045), transparent),
+    rgba(255, 255, 255, .008);
+}
+
+.palace-place-stage[data-place-id="king-Kai"] .palace-place-floorline {
+  background: linear-gradient(90deg, transparent, rgba(130, 200, 194, .34), transparent);
+}
+
+.palace-place-stage[data-place-id="king-Kai"] .palace-place-kind {
+  color: rgba(157, 218, 211, .86);
+  border-color: rgba(130, 200, 194, .22);
+}
+
 /* Meeting = deliberately structured. */
 .palace-place-meeting .palace-place-stage {
   background:
