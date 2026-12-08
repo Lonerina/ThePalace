@@ -3258,15 +3258,17 @@ export default function App() {
                 </div>
               </div>
 
-              <section className="palace-place-stage" aria-labelledby="palace-place-title">
+              <section className="palace-place-stage" data-place-id={architecturalPlace.id} aria-labelledby="palace-place-title">
                 <div className="palace-place-architecture" aria-hidden="true">
                   <div className="palace-place-arch"></div>
                   <div className="palace-place-floorline"></div>
                 </div>
                 <div className="palace-place-intro">
                   <span className="palace-place-kind">
-                    {architecturalPlace.id === "service-spiral"
-                      ? "SERVICE ROUTE"
+                    {architecturalPlace.id === "king-Kai"
+                      ? "KING CHAMBER · EAST WING"
+                      : architecturalPlace.id === "service-spiral"
+                        ? "SERVICE ROUTE"
                       : architecturalPlace.kind === "hall"
                         ? "PALACE HALL"
                         : architecturalPlace.kind === "chamber"
